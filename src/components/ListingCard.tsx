@@ -588,12 +588,12 @@ export function ListingCard({
               </strong>
             </p>
             {(onOpenDescription || onScheduleVisit || onVerifyListing) && (
-              <div className="pt-2 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+              <div className="pt-2 flex flex-wrap items-center justify-center gap-2 sm:w-[404px] sm:max-w-full sm:flex-nowrap sm:justify-start">
                 {onOpenDescription && (
                   <button
                     type="button"
                     onClick={() => onOpenDescription(listing)}
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-lg border px-3 text-xs font-bold transition-colors ${
+                    className={`inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg border px-3 text-xs font-bold whitespace-nowrap transition-colors ${
                       isManagedDark
                         ? 'border-white/35 bg-white/10 text-white hover:bg-white/20'
                         : 'border-[#cfd6df] bg-white text-[#0f2342] hover:border-[#0073b7] hover:text-[#0073b7]'
@@ -607,7 +607,7 @@ export function ListingCard({
                   <button
                     type="button"
                     onClick={() => onScheduleVisit(listing)}
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-lg border px-3 text-xs font-bold transition-colors ${
+                    className={`inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg border px-3 text-xs font-bold whitespace-nowrap transition-colors ${
                       scheduledVisit && scheduledVisit.status !== 'cancelada'
                         ? isManagedDark
                           ? 'border-[#34d399]/60 bg-[#0b7a4b]/35 text-[#a7f3d0] hover:bg-[#0b7a4b]/50'
@@ -643,7 +643,7 @@ export function ListingCard({
                         }, 60);
                       }}
                       aria-label={`Verificar anuncio ${rastreaRef}`}
-                      className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg bg-[#0b7a4b] px-3 text-xs font-extrabold text-white shadow-sm transition-colors hover:bg-[#09623d]"
+                      className="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#0b7a4b] px-4 text-xs font-extrabold whitespace-nowrap text-white shadow-sm transition-colors hover:bg-[#09623d] sm:min-w-0 sm:flex-1"
                     >
                       <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       <span>Verificar</span>
@@ -660,7 +660,7 @@ export function ListingCard({
                         });
                       }}
                       aria-label={`Verificar anuncio ${rastreaRef}`}
-                      className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg bg-[#0b7a4b] px-3 text-xs font-extrabold text-white shadow-sm transition-colors hover:bg-[#09623d]"
+                      className="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#0b7a4b] px-4 text-xs font-extrabold whitespace-nowrap text-white shadow-sm transition-colors hover:bg-[#09623d] sm:min-w-0 sm:flex-1"
                     >
                       <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       <span>Verificar</span>
